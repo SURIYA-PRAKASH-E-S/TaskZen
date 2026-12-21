@@ -2,6 +2,15 @@
 
 TaskZen is a full-stack project management app for organizing team workspaces, projects, tasks, subtasks, and notes. Users authenticate with JWTs and access project features according to their membership roles.
 
+## Live Demo
+
+- Frontend: [TaskZen](https://task-zen-snowy.vercel.app/)
+- Backend: [TaskZen API](https://taskzen-7tpc.onrender.com)
+
+## Application Screenshot
+
+![TaskZen project dashboard](./screenshots/taskzen-dashboard.png)
+
 ## Features
 
 - Account registration, login, email verification, and password recovery
