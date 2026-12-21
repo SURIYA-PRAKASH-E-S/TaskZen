@@ -1,0 +1,43 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "a project management application for beginners",
+  "keywords": [
+    "backend",
+    "api",
+    "creation"
+  ],
+  "license": "ISC",
+  "author": "Suriya Prakash E S",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "prettier": "^3.9.6",
+    "tailwindcss": "^4.3.4"
+  },
+  "dependencies": {
+    "@google/genai": "^2.21.0",
+    "axios": "^1.20.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cookies-parser": "^1.2.0",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mailgen": "^2.0.34",
+    "mongodb": "^7.5.0",
+    "mongoose": "^9.8.0",
+    "multer": "^2.3.0",
+    "nodemailer": "^9.0.3",
+    "nodemon": "^3.1.14"
+  }
+}
